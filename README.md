@@ -70,6 +70,7 @@ to finish. The tables below list single tasks.
 | I want to | Command |
 |---|---|
 | [Lay out a panel in a browser instead of in game](docs/mock.md) | `civ7lab mock serve` |
+| [Put a new mod on the Workshop, hidden](docs/workshop.md#create) | `civ7lab workshop create FOLDER --title TITLE ...` |
 | [Set Workshop tags when the uploader will not](docs/workshop.md) | `civ7lab workshop tags ITEM TAGS` |
 | [Update a Workshop description from a file](docs/workshop.md#description) | `civ7lab workshop description ITEM FILE` |
 | [Upload a new version with release notes](docs/workshop.md#upload) | `civ7lab workshop upload ITEM FOLDER --note FILE` |

@@ -48,6 +48,8 @@ QUOTED = [
     "logs stamps",
     "workshop tags 1234567890",
     'workshop tags 1234567890 "Game Setup" "Gameplay Tweaks" --dry-run',
+    'workshop create mod/my-mod --title "My Mod" --tags UI --description d.txt '
+    "--preview p.jpg --gallery one.png two.png --note notes.txt --dry-run",
 ]
 
 
