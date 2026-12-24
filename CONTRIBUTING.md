@@ -126,7 +126,8 @@ On Linux, against the Steam version, build 25516395:
 - **Logs**: `errors`, `stamps`, `records` and `marker`.
 - **Mock**: `serve` and `fixtures`, with a real mod's panel.
 - **Workshop**: `tags`, `description`, `upload` with release notes and
-  `preview`, on a published item.
+  `preview`, on a published item. `create` with every option, which made a
+  hidden item.
 - **Dev Speed Boost**: every option, played while it was a Workshop mod.
 
 ## How the game behaves
@@ -159,6 +160,8 @@ Facts the code depends on, found by trying them.
 
 ## Known gaps
 
+- **Workshop create**: finishing a half-done item with a second run is tested
+  against a stand-in for Steam's library only.
 - **Windows**: built from the game's community documentation and tested on a
   Windows runner, but not tried against the game there.
 

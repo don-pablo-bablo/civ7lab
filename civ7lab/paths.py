@@ -146,6 +146,15 @@ def user_dir() -> Path | None:
     return _first_dir(candidates)
 
 
+def data_dir() -> Path:
+    """Where civ7lab keeps its own files. It may not exist yet."""
+    if WINDOWS:
+        base = os.environ.get("LOCALAPPDATA") or Path.home() / "AppData/Local"
+    else:
+        base = os.environ.get("XDG_DATA_HOME") or Path.home() / ".local/share"
+    return Path(base) / "civ7lab"
+
+
 def executable() -> Path | None:
     """The game binary for this system: the native Linux build, or on
     Windows the DirectX 12 build."""
